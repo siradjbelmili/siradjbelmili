@@ -4,6 +4,8 @@
 
 I build REST APIs, real-time features and mobile apps — mostly with **TypeScript, Node.js, PostgreSQL and Flutter**.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-siradjbelmili.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://siradjbelmili.github.io)
+
 - 🔧 I enjoy designing clean backend architecture, authentication and databases
 - 📱 Recently built a complete mobile app on my own, from database to UI
 - 🌱 Currently improving at system design and testing
@@ -31,6 +33,8 @@ I build REST APIs, real-time features and mobile apps — mostly with **TypeScri
 #### 💧 [TempClean](https://github.com/siradjbelmili/cleanApp) — *solo, full-stack*
 Mobile app to book professional water-tank cleaning in Algeria.
 Flutter app + TypeScript/Fastify API + PostgreSQL/Prisma. Phone OTP login, live price estimate, map location picker, photo uploads, reservation tracking, worker verification, and FR/EN/AR support. Covered by backend and app tests.
+
+<a href="https://siradjbelmili.github.io/cleanApp/"><img src="https://siradjbelmili.github.io/cleanApp/screenshots/showcase.webp" alt="TempClean app screens" width="100%"></a>
 
 #### 🚗 [Wasselni](https://github.com/Wasselnii/server) — *team project, backend developer*
 Carpooling platform connecting drivers and passengers across Algeria.
