@@ -35,17 +35,3 @@ Flutter app + TypeScript/Fastify API + PostgreSQL/Prisma. Phone OTP login, live 
 #### 🚗 [Wasselni](https://github.com/Wasselnii/server) — *team project, backend developer*
 Carpooling platform connecting drivers and passengers across Algeria.
 I built the **real-time messaging system** (Socket.io), the **bookings module** (create, my bookings, details, cancel) and **ride creation** on a Node.js/Express + TypeScript + PostgreSQL backend.
-
----
-
-### 📊 GitHub Stats
-
-![Siradj's GitHub stats](https://github-readme-stats.vercel.app/api?username=siradjbelmili&show_icons=true&hide_border=true&theme=default)
-
----
-
-### 📫 Contact
-
-<!-- Add your links: -->
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-NAME) -->
-<!-- [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR@EMAIL) -->
